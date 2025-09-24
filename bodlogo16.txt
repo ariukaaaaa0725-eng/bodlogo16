@@ -1,0 +1,22 @@
+def find_with_substring(substring, words):
+    return [word for word in words if substring in word]
+substring1, words1 = 'ca', ('cat', 'car', 'fear', 'center')
+print("Input:")
+print(f"[({substring1}, {words1})]")
+print("Output:")
+print(find_with_substring(substring1, words1))
+
+print()
+
+substring2, words2 = 'o', ('cat', 'dog', 'shatter', 'donut', 'at', 'todo', '')
+print("Input:")
+print(f"[({substring2}, {words2})]")
+print("Output:")
+print(find_with_substring(substring2, words2))
+
+print()
+substring3, words3 = 'oe', ('cat', 'dog', 'shatter', 'donut', 'at', 'todo', '')
+print("Input:")
+print(f"[({substring3}, {words3})]")
+print("Output:")
+print(find_with_substring(substring3, words3))
